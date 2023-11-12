@@ -19,9 +19,9 @@
 
 2) SparkSession
         
-    * Spark 애플리케이션은 SparkSession에 의해 드라이버 프로세스로 제어
+  * Spark 애플리케이션은 SparkSession에 의해 드라이버 프로세스로 제어
 
-    * zeppelin에서 SparkSession 구동 (가져오려는 cvs파일은 zepplin에 존재해야 한다)
+  * zeppelin에서 SparkSession 구동 (가져오려는 cvs파일은 zepplin에 존재해야 한다)
             
         ```python
         %pyspark
