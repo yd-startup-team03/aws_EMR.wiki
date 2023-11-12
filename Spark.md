@@ -9,13 +9,13 @@
 ## 2. Spark
 1) Spark 대화형 콘솔 실행하기 → SparkSession
         
-        ```bash
+        bash
         # python
         ./bin/pyspark
 
         # scala
         ./bin/spark-shell
-        ```
+        
 
 2) SparkSession
         
