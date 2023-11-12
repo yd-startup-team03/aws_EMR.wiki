@@ -8,7 +8,7 @@
     
 ## 2. Spark
 
-    - Spark 대화형 콘솔 실행하기 → SparkSession
+    1) Spark 대화형 콘솔 실행하기 → SparkSession
         
         ```bash
         # python
@@ -18,7 +18,7 @@
         ./bin/spark-shell
         ```
         
-    - SparkSession
+    2) SparkSession
         
         Spark 애플리케이션은 SparkSession에 의해 드라이버 프로세스로 제어
         
@@ -34,13 +34,13 @@
            <img width="1100" alt="스크린샷 2023-11-12 오후 8 33 30" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/692f7ef1-a904-4e07-9bcd-6214d42b84c7">
 
             
-    - partition
+    3) partition
         
         병렬로 작업을 수행 → 파티션이라는 청크로 데이터를 분할
         
         파티션 : 클러스터의 물리적 머신에 존재하는 로우의 집합
         
-    - explain
+    4) explain
         
         DataFrame의 계보나 스파크의 쿼리 실행 계획을 확인할 수 있음
         
@@ -52,7 +52,7 @@
         <img width="1102" alt="스크린샷 2023-11-12 오후 9 53 53" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/61bc06df-3627-44c4-a683-5bc0a1f2f7e6">
 
         
-    - DataFrame vs SQL
+    5) DataFrame vs SQL
         
         Spark는 DataFrame과 SQL query문 두 가지 방법을 통해 데이터를 조회 할 수 있다
         
