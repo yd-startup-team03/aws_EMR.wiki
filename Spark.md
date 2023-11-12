@@ -43,7 +43,9 @@
         
         최종 결과는 가장위, 데이터 소스는 가장아래에 존재
         
-        ![스크린샷 2023-11-12 오후 9.53.53.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/4aa8dd28-9a88-4cfd-bb65-eaf301e3b2a0/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-12_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.53.53.png)
+        
+        <img width="1102" alt="스크린샷 2023-11-12 오후 9 53 53" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/61bc06df-3627-44c4-a683-5bc0a1f2f7e6">
+
         
     - DataFrame vs SQL
         
