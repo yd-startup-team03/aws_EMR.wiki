@@ -1,8 +1,8 @@
-- Spark Docker로 설치
+## 1. Spark Docker로 설치
     
     [[Spark 설치](https://www.notion.so/Spark-884632c2ff634faca732bd540b541f40?pvs=21)](https://www.notion.so/Spark-884632c2ff634faca732bd540b541f40?pvs=21)
     
-- Spark
+## 2. Spark
     - Spark 대화형 콘솔 실행하기 → SparkSession
         
         ```bash
