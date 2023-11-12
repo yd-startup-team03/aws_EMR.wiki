@@ -54,7 +54,7 @@
 
 5) DataFrame vs SQL
         
-  - Spark는 DataFrame과 SQL query문 두 가지 방법을 통해 데이터를 조회 할 수 있다
+    - Spark는 DataFrame과 SQL query문 두 가지 방법을 통해 데이터를 조회 할 수 있다
         
         ```python
         %spark.pyspark
