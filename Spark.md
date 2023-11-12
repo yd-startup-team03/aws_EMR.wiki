@@ -29,7 +29,7 @@
         ```
        
             
-    <img width="1100" alt="스크린샷 2023-11-12 오후 8 33 30" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/692f7ef1-a904-4e07-9bcd-6214d42b84c7">
+        <img width="1100" alt="스크린샷 2023-11-12 오후 8 33 30" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/692f7ef1-a904-4e07-9bcd-6214d42b84c7">
 
             
 3) partition
