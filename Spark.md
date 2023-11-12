@@ -1,8 +1,13 @@
 ## 1. Spark Docker로 설치
     
-    [[Spark 설치](https://www.notion.so/Spark-884632c2ff634faca732bd540b541f40?pvs=21)](https://www.notion.so/Spark-884632c2ff634faca732bd540b541f40?pvs=21)
+[[Apache Spark(아파치 스파크) 학습을 위한 도커 환경 셋업하기 (feat. Zeppelin)](https://kadensungbincho.tistory.com/91)](https://kadensungbincho.tistory.com/91)
+
+[[GitHub - big-data-europe/docker-spark: Apache Spark docker image](https://github.com/big-data-europe/docker-spark)](https://github.com/big-data-europe/docker-spark)
+
+[[GitHub - kadensungbincho/de-hands-on](https://github.com/kadensungbincho/de-hands-on)](https://github.com/kadensungbincho/de-hands-on)
     
 ## 2. Spark
+
     - Spark 대화형 콘솔 실행하기 → SparkSession
         
         ```bash
