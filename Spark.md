@@ -1,10 +1,10 @@
 ## 1. Spark Docker로 설치
     
-- [Apache Spark(아파치 스파크) 학습을 위한 도커 환경 셋업하기 (feat. Zeppelin)](https://kadensungbincho.tistory.com/91)
+* [Apache Spark(아파치 스파크) 학습을 위한 도커 환경 셋업하기 (feat. Zeppelin)](https://kadensungbincho.tistory.com/91)
 
-- [GitHub - big-data-europe/docker-spark: Apache Spark docker](https://github.com/big-data-europe/docker-spark)
+* [GitHub - big-data-europe/docker-spark: Apache Spark docker](https://github.com/big-data-europe/docker-spark)
 
-- [GitHub - kadensungbincho/de-hands-on](https://github.com/kadensungbincho/de-hands-on)
+* [GitHub - kadensungbincho/de-hands-on](https://github.com/kadensungbincho/de-hands-on)
     
 ## 2. Spark
 1) Spark 대화형 콘솔 실행하기 → SparkSession
