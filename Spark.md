@@ -23,9 +23,9 @@
 
   * zeppelin에서 SparkSession 구동 (가져오려는 cvs파일은 zepplin에 존재해야 한다)
             
-        python
-        %pyspark
-        flightData2015 = spark.read.option("inferSchema", "true").option("header", "true").csv("/practice-data/data/flight-data/csv/2015-summary.csv")
+        `python`
+        `%pyspark`
+        `flightData2015 = spark.read.option("inferSchema", "true").option("header", "true").csv("/practice-data/data/flight-data/csv/2015-summary.csv")`
        
             
         <img width="1100" alt="스크린샷 2023-11-12 오후 8 33 30" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/692f7ef1-a904-4e07-9bcd-6214d42b84c7">
