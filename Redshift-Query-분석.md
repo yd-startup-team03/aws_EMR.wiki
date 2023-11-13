@@ -45,3 +45,25 @@ $$
 
 
 ```
+
+Create Session query sample
+
+```
+drop table if exists segment.segment_log_session; 
+
+create table segment.segment_log_session as (
+    SELECT 
+    event.anonymousid || '-' || row_number() over(partition by event.anonymousid order by event.timestamp) as session_id, 
+    event.anonymousid,
+    event.timestamp as session_start_at, 
+    lead(timestamp) over(partition by event.anonymousid order by event.timestamp) as next_session_start_at 
+    FROM (
+        SELECT 
+        e.anonymousid, 
+        e.timestamp, 
+        DATEDIFF(minutes, LAG(e.timestamp) OVER(PARTITION BY e.anonymousid ORDER BY e.timestamp), 
+        e.timestamp) AS inactivity_time 
+        FROM dev.segment.segment_log AS e) as event
+        WHERE (event.inactivity_time > 30 OR event.inactivity_time is null));
+
+```
