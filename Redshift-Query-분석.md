@@ -1,4 +1,4 @@
-# daily log
+## daily log
 ```
 SET json_serialization_enable TO True;
 
@@ -46,8 +46,7 @@ $$
 
 ```
 
-Create Session query sample
-
+## Create Session query
 ```
 drop table if exists segment.segment_log_session; 
 
