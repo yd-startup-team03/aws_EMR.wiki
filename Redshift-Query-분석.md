@@ -1,5 +1,5 @@
 # daily log
-
+```
 SET json_serialization_enable TO True;
 
 insert into segment.segment_log with base1 as(
@@ -44,3 +44,4 @@ END;
 $$
 
 
+```
