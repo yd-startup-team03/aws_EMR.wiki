@@ -84,3 +84,71 @@ aws emr-containers start-job-run \
 
 참고 자료 영상 12:44부터
 
+
+
+
+
+# EMR Serverless Operator
+
+app 생성
+```
+emr_serverless_app = EmrServerlessCreateApplicationOperator(
+    task_id="create_emr_serverless_task",
+    release_label="emr-6.6.0",
+    job_type="SPARK",
+    config={"name": "new_application"},
+)
+```
+
+작업 시작
+
+```
+start_job = EmrServerlessStartJobOperator(
+    task_id="start_emr_serverless_job",
+    application_id=emr_serverless_app_id,
+    execution_role_arn=role_arn,
+    job_driver=SPARK_JOB_DRIVER,
+    configuration_overrides=SPARK_CONFIGURATION_OVERRIDES,
+)
+```
+
+중지
+```
+stop_app = EmrServerlessStopApplicationOperator(
+    task_id="stop_application",
+    application_id=emr_serverless_app_id,
+    force_stop=True,
+)
+```
+
+삭제
+
+```
+delete_app = EmrServerlessDeleteApplicationOperator(
+    task_id="delete_application",
+    application_id=emr_serverless_app_id,
+)
+```
+
+작업 상태 대기
+```
+wait_for_job = EmrServerlessJobSensor(
+    task_id="wait_for_job",
+    application_id=emr_serverless_app_id,
+    job_run_id=start_job.output,
+    # the default is to wait for job completion, here we just wait for the job to be running.
+    target_states={"RUNNING"},
+)
+```
+
+
+```
+wait_for_app_creation = EmrServerlessApplicationSensor(
+    task_id="wait_for_app_creation",
+    application_id=emr_serverless_app_id,
+)
+```
+
+
+
+
