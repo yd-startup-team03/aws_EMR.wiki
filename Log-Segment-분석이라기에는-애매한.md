@@ -8,10 +8,10 @@
 1. `userID` 또는 `anonymousID`둘 중 한가지만 필수사항으로 만족되면 나머지 필드(field)는 선택사항(Optional)이다.
 2. Data type에는 다음과 같은 종류들이 있다. `String`, `Object`, `Date`, `Number`, `Boolean`, `Array[String]` 등
 3. Timestamp에는 다음과 같은 종류들이 있다. `originalTimestamp`, `sentAt`, `receivedAt`, `timestamp`
-  3-1. `originalTimestamp` : 
-  3-2. `setnAt` : 
-  3-3. `receivedAt` : 
-  3-4. `timestamp` : 
+  1. `originalTimestamp` : 
+  2. `setnAt` : 
+  3. `receivedAt` : 
+  4. `timestamp` : 
 ```json
 {
 	"_metadata": {
