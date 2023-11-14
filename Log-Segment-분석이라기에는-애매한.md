@@ -17,6 +17,7 @@
     2. ["context" object](https://segment.com/docs/connections/spec/common#context)
     3. 이벤트의 경우 = [properties](https://segment.com/docs/connections/spec/track#properties) / Object의 경우 = [traits](https://segment.com/docs/connections/spec/identify#traits)
 
+
 ```json
 {
 	"_metadata": {
@@ -28,55 +29,96 @@
 	},
 	//
 	"anonymousId": "", 
+	//
 	"channel": "",
+	//
 	"context": {
+		//
 		"campaign": {},
+		//
 		"ip": "",
+		//
 		"library": {
+			//
 			"name": "",
+			//
 			"version": ""
 		},
+		//
 		"locale": "",
+		//
 		"page": {
+			//
 			"path": "",
+			//
 			"referrer": "",
+			//
 			"search": "",
+			//
 			"title": "",
+			//
 			"url": ""
 		},
+		//
 		"userAgent": "",
+		//
 		"userAgentData": {
+			//
 			"brands": [
 				{
+					//
 					"brand": "",
+					//
 					"version": ""
 				}
 			],
+			//
 			"mobile": ,
+			//
 			"platform": ""
 		}
 	},
+	//
 	"integrations": {},
+	//
 	"messageId": "",
+	//
 	"originalTimestamp": "",
+	//
 	"projectId": "",
+	//
 	"properties": {
+		//
 		"path": "",
+		//
 		"properties": {
+			//
 			"pageName": "",
+			//
 			"routeName": "",
+			//
 			"to": ""
 		},
+		//
 		"referrer": "",
+		//
 		"search": "",
+		//
 		"title": "",
+		//
 		"url": ""
 	},
+	//
 	"receivedAt": "",
+	//
 	"sentAt": "",
+	//
 	"timestamp": "",
+	//
 	"type": "",
+	//
 	"userId": ,
+	//
 	"version": 
 }
 ```
