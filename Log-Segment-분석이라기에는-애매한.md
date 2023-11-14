@@ -7,11 +7,11 @@
 세그먼트 기초
 1. `userID` 또는 `anonymousID`둘 중 한가지만 필수사항으로 만족되면 나머지 필드(field)는 선택사항(Optional)이다.
 2. Data type에는 다음과 같은 종류들이 있다. `String`, `Object`, `Date`, `Number`, `Boolean`, `Array[String]` 등
-3. Timestamp에는 다음과 같은 종류들이 있다. `originalTimestamp`, `sentAt`, `receivedAt`, `timestamp`
-    1. `originalTimestamp` : 
-    2. `setnAt` : 
-    3. `receivedAt` : 
-    4. `timestamp` : 
+3. Timestamp에는 다음과 같은 종류들이 있다.
+    1. `originalTimestamp` : 클라이언트 디바이스에서 콜을 호출했을 때의 장치 시간 (클럭에 의한 오차가 있음)
+    2. `setnAt` : 클라이언트 디바이스에서 콜을 전송했을 때의 장치 시간 (유저의 시계 오차로 인해 오차가 있음)
+    3. `receivedAt` : 서버 사이드에서 콜을 전달 받았을 떄의 장치 시간 (이벤트의 시간 순서가 보장되지 않음)
+    4. `timestamp` : 다음 식으로 계산됨. `receivedAt` - (`sentAt` - `originalTimestamp`)
 ```json
 {
 	"_metadata": {
@@ -75,3 +75,6 @@
 	"version": 
 }
 ```
+
+참고자료
+- https://thetales.co/2017/05/14/%EC%9D%B4%EC%95%BC%EA%B8%B0-21-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8segment%EC%99%80-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98persona/
