@@ -17,6 +17,14 @@
     
     - 타입형
     - 스키마에 명시된 데이터 타입의 일치 여부를 `컴파일 타임`에 확인
+
+      > 1.  컴파일 타임
+      >
+      > - 컴파일 이라는 과정을 통해 기계가 읽을 수 있는 형태로 변환되는 과정
+      >
+      >2. 런타임
+      > 
+      > - 컴파일 타임 이후 프로그램이 동작 되어지는 때
     
     3 ) Spark DataType
      ![scala_datatype](https://github.com/yd-startup-team03/aws_EMR/assets/145730125/ee0678fc-be57-43e9-a50c-301b4cec7649)
