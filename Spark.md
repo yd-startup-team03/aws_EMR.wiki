@@ -83,7 +83,9 @@
         
         <img width="1108" alt="스크린샷 2023-11-12 오후 10 15 57" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/2523b270-48be-4170-90bf-dade01a249e4">
 
-6) 스키마 정의하기
+## 3. 구조적 API  
+
+1) 스키마 정의하기
     
     
     <img width="937" alt="스크린샷 2023-11-15 오후 9 32 23" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/1d200084-f434-409f-96ab-43898fd6d13d">
@@ -107,7 +109,7 @@
         ```
         
 
-7) 컬럼과 표현식
+2) 컬럼과 표현식
     - 표현식 : DataFrame 레코드의 여러 값에 대한 트랜스포메이션 집합, 표현식으로 DataFrame의 컬럼을 선택, 조작, 제거할 수 있다
     - 컬럼
         
@@ -127,7 +129,7 @@
         expr("someCol") - 5
         ```
         
-8) DataFrame 컬럼에 접근
+3) DataFrame 컬럼에 접근
     
     ```python
     %spark.pyspark
@@ -141,7 +143,7 @@
     <img width="935" alt="스크린샷 2023-11-15 오후 9 51 12" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/1fc9e01f-75c3-44a8-b1fd-7d54775f8899">
 
     
-9) Row 생성
+4) Row 생성
     
     ```python
     %spark.pyspark
@@ -157,7 +159,7 @@
 
         
     
-10) DataFrame 생성하기
+5) DataFrame 생성하기
     
     ```python
     %spark.pyspark
@@ -183,7 +185,7 @@
     <img width="931" alt="스크린샷 2023-11-15 오후 10 05 15" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/3a959952-775a-4dfe-ab3a-2444a8f3159c">
 
     
-11) DataFrame에서 특정 컬럼 값들만 가져오기
+6) DataFrame에서 특정 컬럼 값들만 가져오기
     - select
         
         ```python
