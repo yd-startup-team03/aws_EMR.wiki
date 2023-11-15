@@ -19,9 +19,9 @@
     - 스키마에 명시된 데이터 타입의 일치 여부를 `컴파일 타임`에 확인
     
     3 ) Spark DataType
-    
-    ![IMG_3162 HEIC](https://github.com/yd-startup-team03/aws_EMR/assets/145730125/b06ec07c-64ae-4a83-9cbb-9e482dd1c2fd)
+     ![IMG_3162](https://github.com/yd-startup-team03/aws_EMR/assets/145730125/b889b505-a42b-4cbc-87c6-2259dd04e66b)
 
+    
     
     
 2. 스키마
