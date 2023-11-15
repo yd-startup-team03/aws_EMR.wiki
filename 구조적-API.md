@@ -19,7 +19,8 @@
     - 스키마에 명시된 데이터 타입의 일치 여부를 `컴파일 타임`에 확인
     
     3 ) Spark DataType
-     ![IMG_3162](https://github.com/yd-startup-team03/aws_EMR/assets/145730125/b889b505-a42b-4cbc-87c6-2259dd04e66b)
+     ![scala_datatype](https://github.com/yd-startup-team03/aws_EMR/assets/145730125/ee0678fc-be57-43e9-a50c-301b4cec7649)
+
 
     
     
