@@ -85,7 +85,9 @@
 
 6) 스키마 정의하기
     
-    ![스크린샷 2023-11-15 오후 9.32.23.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/7687c67f-df61-4e97-b5cb-147b98ef1dbb/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.32.23.png)
+    
+    <img width="937" alt="스크린샷 2023-11-15 오후 9 32 23" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/1d200084-f434-409f-96ab-43898fd6d13d">
+
     
     - 여러 개의 StructField 타입 필드로 구성된  StructType
         
@@ -135,7 +137,9 @@
     df.columns
     ```
     
-    ![스크린샷 2023-11-15 오후 9.51.12.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/f63a3956-6874-4507-8dee-17610b259e4a/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.51.12.png)
+    
+    <img width="935" alt="스크린샷 2023-11-15 오후 9 51 12" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/1fc9e01f-75c3-44a8-b1fd-7d54775f8899">
+
     
 9) Row 생성
     
@@ -149,7 +153,8 @@
     
     - 마치 리스트 조회하는것 처럼 조회가 가능하다
         
-        ![스크린샷 2023-11-15 오후 9.55.01.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/be0cd39e-6d2f-4598-b58a-eed94a3ac22a/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.55.01.png)
+    <img width="934" alt="스크린샷 2023-11-15 오후 9 55 01" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/cb65bc8e-87dd-4b6b-a625-7ce9777f8469">
+
         
     
 10) DataFrame 생성하기
@@ -175,7 +180,8 @@
     myDF.show()
     ```
     
-    ![스크린샷 2023-11-15 오후 10.05.15.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/6e149773-26c1-42bf-a23b-4ccad6a400e9/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.05.15.png)
+    <img width="931" alt="스크린샷 2023-11-15 오후 10 05 15" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/3a959952-775a-4dfe-ab3a-2444a8f3159c">
+
     
 11) DataFrame에서 특정 컬럼 값들만 가져오기
     - select
@@ -198,7 +204,8 @@
         ).show(2)
         ```
         
-        ![스크린샷 2023-11-15 오후 10.12.32.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/ea1b1259-5816-45b5-9aea-5289ba0f312f/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.12.32.png)
+        <img width="939" alt="스크린샷 2023-11-15 오후 10 12 32" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/d3c76aef-0e29-40ec-a3a5-c2d8d0f0fddf">
+
         
     
     - expr : 단순 컬럼 참조나 문자열을 이용해 컬럼명을 참조할 수 있다
@@ -212,7 +219,9 @@
         df.selectExpr("DEST_COUNTRY_NAME as destination").show(2)
         ```
         
-        ![스크린샷 2023-11-15 오후 10.19.16.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/b0c9101c-962b-497d-9518-1acf912012b5/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.19.16.png)
+        <img width="934" alt="스크린샷 2023-11-15 오후 10 19 16" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/51e440fb-abba-45c8-b3ef-65640ee1af6e">
+
+
         
         ```python
         %spark.pyspark
@@ -227,5 +236,7 @@
         df.selectExpr("avg(count)", "count(distinct(DEST_COUNT_NAME))").show(2)
         
         ```
+
+        <img width="937" alt="스크린샷 2023-11-15 오후 10 24 29" src="https://github.com/yd-startup-team03/aws_EMR/assets/145730125/a679957e-239c-4bf9-ad04-2048361abd6e">
+
         
-        ![스크린샷 2023-11-15 오후 10.24.29.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ec4b0f50-06a6-450e-9bc3-47d401d246e4/cc497501-022a-4ede-9a46-d571c3cec103/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-11-15_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.24.29.png)
