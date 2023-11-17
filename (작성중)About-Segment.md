@@ -6,7 +6,7 @@
 
 
 ## Sources & Destinations
-Source(출발지)의 종류 : Web(Analytics.js), Mobile, Server, CloudApp, [UserCreatedSourceFunctions](https://segment.com/docs/connections/functions/source-functions/) 등</br>
+Source(출발지)의 종류 : Web(Analytics.js), Mobile, Server, CloudApp, [UserCreatedSourceFunctions](https://segment.com/docs/connections/functions/source-functions/) 등<br>
 Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등등
 
 
