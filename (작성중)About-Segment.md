@@ -5,6 +5,10 @@
 모바일 앱 / 웹사이트 / 서버 등 에서의 활동을 번역하여 대상에게 전송하는 메세지 컨텐츠이다.
 
 
+## Sources & Destinations
+Source(출발지)의 종류 : Web(Analytics.js), Mobile, Server, CloudApp, [UserCreatedSourceFunctions](https://segment.com/docs/connections/functions/source-functions/) 등
+Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등등
+
 
 # 세그먼트 기초
 1. `userID` 또는 `anonymousID`둘 중 한가지만 필수사항으로 만족되면 나머지 필드(field)는 선택사항(Optional)이다.
@@ -137,4 +141,5 @@
 ```
 
 참고자료
+- https://segment.com/docs/guides/intro-impl/
 - https://thetales.co/2017/05/14/%EC%9D%B4%EC%95%BC%EA%B8%B0-21-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8segment%EC%99%80-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98persona/
