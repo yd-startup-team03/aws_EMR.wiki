@@ -15,13 +15,13 @@ Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등
 1. Data type에는 다음과 같은 종류들이 있다. `String`, `Object`, `Date`, `Number`, `Boolean`, `Array[String]` 등
 1. Timestamp에는 다음과 같은 종류들이 있다.
     1. `originalTimestamp` : 클라이언트 디바이스에서 콜을 호출했을 때의 장치 시간 (클럭에 의한 오차가 있음)
-    2. `setnAt` : 클라이언트 디바이스에서 콜을 전송했을 때의 장치 시간 (유저의 시계 오차로 인해 오차가 있음)
-    3. `receivedAt` : 서버 사이드에서 콜을 전달 받았을 떄의 장치 시간 (이벤트의 시간 순서가 보장되지 않음)
-    4. `timestamp` : 다음 식으로 계산됨. `receivedAt` - (`sentAt` - `originalTimestamp`)
+    1. `setnAt` : 클라이언트 디바이스에서 콜을 전송했을 때의 장치 시간 (유저의 시계 오차로 인해 오차가 있음)
+    1. `receivedAt` : 서버 사이드에서 콜을 전달 받았을 떄의 장치 시간 (이벤트의 시간 순서가 보장되지 않음)
+    1. `timestamp` : 다음 식으로 계산됨. `receivedAt` - (`sentAt` - `originalTimestamp`)
 1. 세그먼트는 크게 [세 부분](https://segment.com/docs/guides/intro-impl/#anatomy-of-a-segment-message)으로 나뉜다.
     1. [common fields](https://segment.com/docs/connections/spec/common/)
-    2. ["context" object](https://segment.com/docs/connections/spec/common#context)
-    3. 이벤트의 경우 = [properties](https://segment.com/docs/connections/spec/track#properties) / Object의 경우 = [traits](https://segment.com/docs/connections/spec/identify#traits)
+    1. ["context" object](https://segment.com/docs/connections/spec/common#context)
+    1. 이벤트의 경우 = [properties](https://segment.com/docs/connections/spec/track#properties) / Object의 경우 = [traits](https://segment.com/docs/connections/spec/identify#traits)
 
 
 ---
