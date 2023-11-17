@@ -5,7 +5,7 @@
 모바일 앱 / 웹사이트 / 서버 등 에서의 활동을 번역하여 대상에게 전송하는 메세지 컨텐츠이다.
 
 
-## Sources & Destinations
+# Sources & Destinations
 Source(출발지)의 종류 : Web(Analytics.js), Mobile, Server, CloudApp, [UserCreatedSourceFunctions](https://segment.com/docs/connections/functions/source-functions/) 등<br>
 Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등등
 
@@ -22,9 +22,6 @@ Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등
     1. [common fields](https://segment.com/docs/connections/spec/common/)
     2. ["context" object](https://segment.com/docs/connections/spec/common#context)
     3. 이벤트의 경우 = [properties](https://segment.com/docs/connections/spec/track#properties) / Object의 경우 = [traits](https://segment.com/docs/connections/spec/identify#traits)
-
-
-## 
 
 
 ---
