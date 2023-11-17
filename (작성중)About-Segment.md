@@ -25,6 +25,9 @@ Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등
     1. 이벤트의 경우 = [properties](https://segment.com/docs/connections/spec/track#properties) / Object의 경우 = [traits](https://segment.com/docs/connections/spec/identify#traits)
 
 
+---
+
+
 참고자료
 - https://segment.com/docs/guides/intro-impl/
 - https://thetales.co/2017/05/14/%EC%9D%B4%EC%95%BC%EA%B8%B0-21-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8segment%EC%99%80-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98persona/
