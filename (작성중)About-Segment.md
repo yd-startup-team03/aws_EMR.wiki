@@ -27,7 +27,7 @@ Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등
 ---
 
 
-참고
+# example data
 > `json`에서의 comment는 더블 슬래시 (`//`) 입니다.
 > 아래는 `Log Segment`에서 각 `Key`, `value`가 어떤 의미를 가지게 되는지에 대한 설명입니다.
 
