@@ -2,12 +2,13 @@
 
 
 # 세그먼트란?
-모바일 앱 / 웹사이트 / 서버 등 에서의 활동을 번역하여 대상에게 전송하는 메세지 컨텐츠이다.
+모바일 앱 / 웹사이트 / 서버 등 에서 고객의 활동 내역을 '대상'에게 전송하는 메세지 컨텐츠이다.
+
 
 
 # Sources & Destinations
 Source(출발지)의 종류 : Web(Analytics.js), Mobile, Server, CloudApp, [UserCreatedSourceFunctions](https://segment.com/docs/connections/functions/source-functions/) 등<br>
-Destination(도착지)의 종류 : 분석 툴 또는 비즈니스 관련 앱 등등
+Destination(도착지)의 종류 : 광고송출, 이메일 전송, 등의 데이터 푸시메시지, 분석 툴, 웹훅, DW 등
 
 
 # 세그먼트 기초 구조
