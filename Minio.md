@@ -9,7 +9,7 @@
 또한 Spark 에서 minio 로 endpoint를 임시로 지정하여 프로젝트 테스트를 원활하게 해볼 수 있다.
 
 
-주소 : http://192.168.35.239:9000
+주소 :
 
 admin / password -> Discord 참고
 
