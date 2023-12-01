@@ -25,7 +25,8 @@
 > ` [\s,.] ` -> 모든 공백 문자(` \s `), ',', '.' 와 일치하는 문자<br>
 > 주의:<br>
 > '\section'과 일치하는 RE를 작성하려면 ` \\\\section `을 작성해야 한다는데 뭔소린지 모르겠음...<br>
-> [백 슬래시 전염병: 참고링크](https://docs.python.org/ko/3/howto/regex.html#the-backslash-plague)<br><br>
+
+[백 슬래시 전염병: 참고링크](https://docs.python.org/ko/3/howto/regex.html#the-backslash-plague)<br><br>
 
 ` . ` -> 모든 문자 1개(`re.DOTALL`)<br>
 
@@ -57,6 +58,4 @@
 > ` {1,} ` => ` + `<br>
 > ` {0,1} ` => ` ? `<br><br>
 
-
-
-> 참고 링크 : https://docs.python.org/ko/3/howto/regex.html
+참고 링크 : https://docs.python.org/ko/3/howto/regex.html
