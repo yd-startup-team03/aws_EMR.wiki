@@ -33,7 +33,8 @@ boto3 를 통해 Path 값을 갖도록 해보기
 
 1) airflow docker-compose file
 
-```
+
+``
 # Licensed to the Apache Software Foundation (ASF) under one
 # or more contributor license agreements.  See the NOTICE file
 # distributed with this work for additional information
@@ -160,7 +161,7 @@ services:
 volumes:
   postgres-db-volume:
 
-```
+``
 
 2) airflow -> Admin -> Connections 
 ![스크린샷 2023-12-04 오후 8 16 16](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/547a19d6-2c7f-4699-93bb-7a0c808aed32)
