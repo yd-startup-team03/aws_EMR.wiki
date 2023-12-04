@@ -49,5 +49,10 @@ Airflow에서 S3 스토리지 접근 가능
 4) Dag 
 ![day](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/eae5d4bc-25b0-4bb6-a5f8-48a20de345cc)
 
+s3 hook의 list_keys를 통해, 버킷 폴더의 파일을 파악한 뒤,
+파일이 존재한다면 send_slack_success 를 통해 성공 여부와 함께 prefix, 파일 개수를 보내고.
+파일이 없다면 실패 메세지를 보내도록 설정.
+
+
 
 
