@@ -3,6 +3,8 @@
 참고자료 : [youtube/airflow](https://www.youtube.com/watch?v=sVNvAtIZWdQ&list=PLwFJcsJ61o[youtube/airflow](https://www.youtube.com/watch?v=sVNvAtIZWdQ&list=PLwFJcsJ61oujAqYpMp1kdUBcPG0sE0QMT&index=17)ujAqYpMp1kdUBcPG0sE0QMT&index=17)
 , Airflow 공식문서
 
+***
+
 ## 1. 목표
 
 S3에 실시간으로 적재되는 세그먼트 데이터는, KST 기준 전일 오전 09시~ KST 기준 당일 오전 10시까지 25시간의 데이터로 일 단위 파티셔닝 돼서 저장된다.
