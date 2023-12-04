@@ -47,4 +47,7 @@ Airflow에서 S3 스토리지 접근 가능
 현재 날짜의 파티셔닝 폴더명을 변수로 지정
 
 4) Dag 
+![day](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/eae5d4bc-25b0-4bb6-a5f8-48a20de345cc)
+
+
 
