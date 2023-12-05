@@ -53,7 +53,10 @@ s3 hook의 list_keys를 통해, 버킷 폴더의 파일을 파악한 뒤,
 파일이 존재한다면 send_slack_success 를 통해 성공 여부와 함께 prefix, 파일 개수를 보내고.
 파일이 없다면 실패 메세지를 보내도록 설정.
 
+---기존---
 ![스크린샷 2023-12-05 오전 8 14 21](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/e99cdd97-b042-449f-b3a7-83820e74a55f)
 
+---멘토링 후 파일 크기와 날짜 출력 추가---
+![스크린샷 2023-12-06 오전 7 05 55](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/c49dfc16-087f-400d-b3db-45f4210c1a84)
 
 
