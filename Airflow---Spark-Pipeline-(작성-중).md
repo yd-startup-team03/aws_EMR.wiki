@@ -26,7 +26,7 @@ S3에 실시간으로 적재되는 세그먼트 데이터는, KST 기준 전일 
 1. S3 의 버킷 중 Segment-log가 적재되는 폴더의 prefix를 이용하여 해당 폴더의 .gz 파일명들을 Spark 로 전달하고,
 boto3 를 통해 Path 값을 갖도록 해보기
 
-2. 폴더의 prefix는, Airflow 변수에 defalut 값을 넣고, DAG 가 실행될 때마다 24시간 (밀리초단위)을 더한 값으로 변경해서, 매일 매일 변하는 파티셔닝에 적용되도록 해보기
+2. 폴더의 prefix는, Airflow 변수에 defalut 값을 넣고, DAG 가 실행될 때마다 24시간 (밀리초단위)을 더한 값으로 변경해서,  매일 변하는 파티션에 적용되도록 해보기
 
 
 ## 4. 진행
@@ -38,7 +38,7 @@ boto3 를 통해 Path 값을 갖도록 해보기
 2) airflow -> Admin -> Connections 
 ![스크린샷 2023-12-04 오후 8 16 16](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/547a19d6-2c7f-4699-93bb-7a0c808aed32)
 
-aws access_key_id , secret~ 입력 , host는 로컬 도커이므로 host.docker.internal:9000 입력 -> aws_conn_id="minio_conn_2"로 설정 시
+aws access_key_id , secret~ 입력 , host는 로컬 도커이므로 host.docker.internal:9000 입력 -> aws_conn_id="minio_conn"로 설정 시
 Airflow에서 S3 스토리지 접근 가능
 
 
