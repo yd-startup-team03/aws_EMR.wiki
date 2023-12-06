@@ -36,17 +36,19 @@ boto3 를 통해 Path 값을 갖도록 해보기
 docker-compose.yaml 과 .env 파일을 같은 폴더에 두고
 docker-compose up -d airflow db init 실행, 
 
-<detail>
-<summary>.env</summary>
+
+.env
+``
+
 AIRFLOW_UID=501
 AIRFLOW_GID=0
 
-</details>
+``
 
 
+docker-compose.yaml
+``
 
-<detail>
-<summary>docker-compose.yaml</summary>
 # Licensed to the Apache Software Foundation (ASF) under one
 # or more contributor license agreements.  See the NOTICE file
 # distributed with this work for additional information
@@ -183,7 +185,7 @@ volumes:
   postgres-db-volume:
 
 
-</details>
+``
 
 2) airflow -> Admin -> Connections 
 ![스크린샷 2023-12-04 오후 8 16 16](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/547a19d6-2c7f-4699-93bb-7a0c808aed32)
