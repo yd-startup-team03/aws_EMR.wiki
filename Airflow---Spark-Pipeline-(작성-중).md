@@ -31,7 +31,17 @@ boto3 를 통해 Path 값을 갖도록 해보기
 
 ## 4. 진행
 
-1) airflow docker-compose file
+1) airflow docker로 띄우기(mac)
+
+docker-compose.file 과 .env 파일을 같은 폴더에 두고
+docker-compose up -d airflow db init 실행, 
+
+<detail>
+<summary>.env</summary>
+AIRFLOW_UID=501
+AIRFLOW_GID=0
+
+</details>
 
 
 
