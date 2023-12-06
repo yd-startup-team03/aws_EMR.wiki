@@ -38,16 +38,18 @@ docker-compose up -d airflow db init 실행,
 
 
 .env
-``
+```
 
 AIRFLOW_UID=501
 AIRFLOW_GID=0
 
-``
+```
 
 
 docker-compose.yaml
-``
+
+
+```
 
 # Licensed to the Apache Software Foundation (ASF) under one
 # or more contributor license agreements.  See the NOTICE file
@@ -185,7 +187,7 @@ volumes:
   postgres-db-volume:
 
 
-``
+```
 
 2) airflow -> Admin -> Connections 
 ![스크린샷 2023-12-04 오후 8 16 16](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/547a19d6-2c7f-4699-93bb-7a0c808aed32)
