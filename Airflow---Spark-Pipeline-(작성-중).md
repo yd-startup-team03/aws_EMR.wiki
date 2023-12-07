@@ -107,9 +107,9 @@ s3 hook의 list_keys를 통해, 버킷 폴더의 파일을 파악한 뒤,
 
 
 ### 2. 역할, 정책 부여하기
-![emr-role](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/e4417670-1775-48e6-a77a-67569d2e06d9
+![emr-role](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/e4417670-1775-48e6-a77a-67569d2e06d9)
 ![policy](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/f5cb969f-20e6-4a00-822e-1ae7a6bdc0e0)
-)
+
 위와 같이 emr 및 s3 에 관한 역할 및 정책을 줘야 airflow 에서 arn 사용 가능, role에 arn 복사하여 Dag 에 쓸 예정
 
 [방법이 잘 나와있는 github 입니다.](https://github.com/johnny-chivers/emr-serverless)
