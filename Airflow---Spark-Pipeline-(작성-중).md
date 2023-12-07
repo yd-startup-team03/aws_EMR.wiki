@@ -93,3 +93,64 @@ s3 hook의 list_keys를 통해, 버킷 폴더의 파일을 파악한 뒤,
 ![스크린샷 2023-12-06 오전 7 05 55](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/c49dfc16-087f-400d-b3db-45f4210c1a84)
 
 
+
+
+
+***
+## EMR Serverless Operator 를 통한 Spark job 자동화 과정
+
+### 1. aws IAM 권한
+
+필요한 것 : Access key ID,Secret access key 
+
+발급 방법 : [블로그](https://docs.genians.com/nac/6.0/rc/ko/install/aws/access-key-setting.html)
+
+
+### 2. 역할, 정책 부여하기
+![emr-role](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/e4417670-1775-48e6-a77a-67569d2e06d9
+![policy](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/f5cb969f-20e6-4a00-822e-1ae7a6bdc0e0)
+)
+위와 같이 emr 및 s3 에 관한 역할 및 정책을 줘야 airflow 에서 arn 사용 가능, role에 arn 복사하여 Dag 에 쓸 예정
+
+[방법이 잘 나와있는 github 입니다.](https://github.com/johnny-chivers/emr-serverless)
+
+### 3. AWS 콘솔에서 EMR 접근
+![emr-studio](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/5f697141-adb5-448e-9164-3c4ddcf8ffaa)
+
+Studio 생성  ( Studio 가 있어야 애플리케이션 생성이 가능함 )
+![emr-studio2](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/8bc31e0a-a3e7-4e7d-a662-afd366b4c183)
+스튜디오 접근
+
+### 4.Studio 를 통해 ,애플리케이션 관리로 이동
+![emr-serverless-ui-1](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/cd589e2d-3f85-45b4-83f0-3e9226a52560)
+
+
+### 5.App 생성 UI 
+
+ ![emr-app](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/87711ae1-4dab-4969-814a-e9024f444091)
+
+실제 airflow에선, 이곳에서 app을 생성하고 , job을 제출하고 지우는 과정을 진행
+
+### 6.Submit job
+![emr-submit-job](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/7c479c6e-3e5a-462c-8e4c-547232b1d754)
+
+Job 을 UI 로 제출하게 되면 위와 같이 진행된다, 스크립트 경로를 통하여 팀에서 완료한 spark.py 폴더를 제출 경로로 지정할 수 있고 
+아까 만든 역할을 통해 airflow 및 studio 에서 emr 사용이 가능.
+
+
+### 7. Dag 수정 ( 기존 S3 hook DAG 에 emrserverless operator 추가 )
+
+[Dag_Code](https://github.com/yd-startup-team03/aws_EMR/blob/feature/airflow/pipeline.py)
+
+
+### 추가 작업
+
+1) 팀에서 완료한 pyspark 코드에, 파라미터로 prefix를 줘서. 매일 매일 바뀐 path로 spark job이 제출되도록 하기
+2) submit job 에 코드를 추가하여, 필요한 라이브러리들을 app 생성 시 적용시키기
+
+3)
+![스크린샷 2023-12-07 오후 7 19 57](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/9b6f6d90-5e87-4d1a-8902-1152fd8f2a63)
+
+spark_success task에서 spark 의 성공 여부를 slack 메세지로 받게 되는데, 이 때 데이터 정합성체크를 하기 위해 어떤 log들을 추가할지 구상
+
+ 
