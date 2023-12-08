@@ -146,6 +146,7 @@ Job 을 UI 로 제출하게 되면 위와 같이 진행된다, 스크립트 경�
 ### 추가 작업
 
 1) 팀에서 완료한 pyspark 코드에, 파라미터로 prefix를 줘서. 매일 매일 바뀐 path로 spark job이 제출되도록 하기
+--> 12.08 완료
 2) submit job 에 코드를 추가하여, 필요한 라이브러리들을 app 생성 시 적용시키기
 
 3)
@@ -153,4 +154,11 @@ Job 을 UI 로 제출하게 되면 위와 같이 진행된다, 스크립트 경�
 
 spark_success task에서 spark 의 성공 여부를 slack 메세지로 받게 되는데, 이 때 데이터 정합성체크를 하기 위해 어떤 log들을 추가할지 구상
 
- 
+
+### 8. Spark Job slack 
+
+실패 시 
+![fail_emr](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/29bb5c41-f0c8-4fe2-aacf-8d51e9c9af0d)
+
+성공 시 
+![success_airflow](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/0cee4d3b-ad2f-45fb-8d92-d0cfdbc5303e)
