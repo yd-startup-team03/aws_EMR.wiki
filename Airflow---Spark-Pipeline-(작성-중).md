@@ -162,3 +162,27 @@ spark_success task에서 spark 의 성공 여부를 slack 메세지로 받게 �
 
 성공 시 
 ![success_airflow](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/0cee4d3b-ad2f-45fb-8d92-d0cfdbc5303e)
+
+### 9. Spark Scripts
+
+```
+from pyspark.sql import SparkSession
+import pyspark
+from pyspark.sql.functions import col
+from pyspark.sql.functions import from_utc_timestamp, date_format
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--path", help="파일 경로의 추가 부분")
+args = parser.parse_args()
+
+spark = SparkSession.builder.appName("Test for airflow").getOrCreate()
+
+
+base_path = "s3://taehun-s3-bucket-230717/"
+file_path = base_path + args.path + "/*"
+df = spark.read.option("multiline","true").json(file_path)
+
+
+df.write.json("s3://taehun-s3-bucket-230717/csv/output.json",mode="overwrite")
+```
