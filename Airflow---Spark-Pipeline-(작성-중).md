@@ -186,3 +186,7 @@ df = spark.read.option("multiline","true").json(file_path)
 
 df.write.json("s3://taehun-s3-bucket-230717/csv/output.json",mode="overwrite")
 ```
+
+## 변경 예정 사항
+
+* 현재 Emroperator 를 통해, App 생성 , Job 제출 , App 삭제 과정을 자동화하였으나, App 을 삭제하게된다면 SparkUI를 통해 사용된 리소스, 로그들을 볼 수  없고 배치 작업에서 매일 app을 새로 생성하는 게 시간적으로 낭비라고 생각하여( EmrServerless 는 app생성 비용이 부과되지않음) 기존에 생성된 App을 통해, Job 제출 후 App을 중지하는 아키텍처로 변경 계획 
