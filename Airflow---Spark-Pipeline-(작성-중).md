@@ -190,3 +190,15 @@ df.write.json("s3://taehun-s3-bucket-230717/csv/output.json",mode="overwrite")
 ## 변경 예정 사항
 
 * 현재 Emroperator 를 통해, App 생성 , Job 제출 , App 삭제 과정을 자동화하였으나, App 을 삭제하게된다면 SparkUI를 통해 사용된 리소스, 로그들을 볼 수  없고 배치 작업에서 매일 app을 새로 생성하는 게 시간적으로 낭비라고 생각하여( EmrServerless 는 app생성 비용이 부과되지않음) 기존에 생성된 App을 통해, Job 제출 후 App을 중지하는 아키텍처로 변경 계획 
+
+### 변경 내용
+![emr_app_ui_1](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/1cd487cf-c3b6-4c74-98bf-466663b53716)
+
+app 생성 후 airflow에서 이 app 을 실행하여 Job 제출 -> App 중지 로 변경
+
+
+![스크린샷 2023-12-09 오후 3 22 18 (1)](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/740c442e-e1da-4761-a6fe-1984521db807)
+![Spark_web_ui](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/0ec129db-266d-47e4-a1bf-13aa10bd822a)
+
+
+기존 앱 생성, 삭제 단계가 사라져서 Dag 완료 속도가 훨씬 빨라지고 ( 기존 3~4분 ->2분 ) , App이 계속 emr studio 에 남아있어, 로그를 Spark Web UI 로 쉽게 볼 수 있음( 기존엔 S3 에 설정해뒀던 Log 폴더로 들어가서, 직접 Log 를 확인해야했음 )   
