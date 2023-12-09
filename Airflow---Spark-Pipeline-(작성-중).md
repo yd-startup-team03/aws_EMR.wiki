@@ -202,3 +202,11 @@ app 생성 후 airflow에서 이 app 을 실행하여 Job 제출 -> App 중지 �
 
 
 기존 앱 생성, 삭제 단계가 사라져서 Dag 완료 속도가 훨씬 빨라지고 ( 기존 3~4분 ->2분 ) , App이 계속 emr studio 에 남아있어, 로그를 Spark Web UI 로 쉽게 볼 수 있음( 기존엔 S3 에 설정해뒀던 Log 폴더로 들어가서, 직접 Log 를 확인해야했음 )   
+
+### 10. 데이터 정합성 체크 추가
+
+chasago.py 코드를 통해 적재되는 파일과, 원천 데이터에서 message ID 의 중복값 , row 수를 체크하는 새로운 pyspark 스크립트를 추가해서
+slack으로 알람받기 구현.
+![success_data_test](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/edef9372-aa2d-458d-82ee-0483e4ade075)
+
+
