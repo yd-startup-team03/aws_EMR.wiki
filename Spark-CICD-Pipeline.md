@@ -212,3 +212,15 @@ slack으로 알람받기 구현.
 
 
 
+### 11.최종 정리
+![스크린샷 2023-12-11 오전 7 33 50](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/d321985b-6490-4367-99b0-c42079607834)
+
+1. S3에 매일 오전 10시에 로그 데이터 적재 
+2. 매일 오전 10시 30분에 맞춰진 airflow DAG 가 실행
+3. list_keys task에서 S3hook을 이용하여 ETL 을 진행 할 데이터가 있는 prefix 폴더를 접근, 데이터가 있다면 데이터의 크기, prefix, 날짜, 개수 등의 정보를 send_slack_success task에서 운영자에게 slack message를 보낸 뒤 다음 task 진행, 데이터가 존재하지않다면 실패 메세지를 보낸 뒤 task 종료 
+
+4. start_job_1 을 통해서 emr_serverless 에 생성해뒀던 app에 데이터 처리 spark 코드를 전달하여 job 실행
+5. 성공 시 slack 으로 spark 작업 완료 메세지 전송 , 실패 시 실패 메세지 전송
+6. 데이터 정합성 체크를 위하여 check_data task 실행 -> 원본 데이터와, redshift에 적재한 데이터의 pk값,전체 row의 count값 정보를 가져옴
+7. check_data_slack 에서 가져온 정보를 slack 메세지로 전송, airflow 작업 종료 메세지 전송
+
