@@ -225,7 +225,10 @@ slack으로 알람받기 구현.
 7. check_data_slack 에서 가져온 정보를 slack 메세지로 전송, airflow 작업 종료 메세지 전송
 
 
-### 12. Scala 코드 테스트 완료
+### 12. Scala 코드 테스트 / Redshift 적재 완료
 ![스크린샷 2023-12-12 오후 4 27 24](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/3164c668-f1b9-4bba-8fd3-11ef939aa423)
 
+![table_success](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/52baa531-1a9d-4634-a773-6cf3b2084e97)
+
+![sessiontable](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/00668435-e32b-4980-905b-85094fe7a956)
 
