@@ -224,3 +224,8 @@ slack으로 알람받기 구현.
 6. 데이터 정합성 체크를 위하여 check_data task 실행 -> 원본 데이터와, redshift에 적재한 데이터의 pk값,전체 row의 count값 정보를 가져옴
 7. check_data_slack 에서 가져온 정보를 slack 메세지로 전송, airflow 작업 종료 메세지 전송
 
+
+### 12. Scala 코드 테스트 완료
+![스크린샷 2023-12-12 오후 4 27 24](https://github.com/yd-startup-team03/aws_EMR/assets/113021892/3164c668-f1b9-4bba-8fd3-11ef939aa423)
+
+
